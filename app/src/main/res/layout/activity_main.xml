@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="350dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="120dp"
+        android:layout_gravity="center_horizontal">
+
+        <SeekBar
+            android:id="@+id/SeekBarRed"
+            android:layout_width="300dp"
+            android:layout_height="30dp"
+            android:progress="0"
+            android:max="255"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <SeekBar
+            android:id="@+id/SeekBarGreen"
+            android:layout_width="300dp"
+            android:layout_height="30dp"
+            android:progress="0"
+            android:max="255"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <SeekBar
+            android:id="@+id/SeekBarBlue"
+            android:layout_width="300dp"
+            android:layout_height="30dp"
+            android:progress="0"
+            android:max="255"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <TextView
+            android:id="@+id/TextViewRed"
+            android:layout_width="35dp"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="17sp"
+            app:layout_constraintStart_toEndOf="@id/SeekBarRed"
+            app:layout_constraintBottom_toBottomOf="@id/SeekBarRed"
+            app:layout_constraintTop_toTopOf="@id/SeekBarRed"/>
+
+        <TextView
+            android:id="@+id/TextViewGreen"
+            android:layout_width="35dp"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="17sp"
+            app:layout_constraintStart_toEndOf="@id/SeekBarGreen"
+            app:layout_constraintBottom_toBottomOf="@id/SeekBarGreen"
+            app:layout_constraintTop_toTopOf="@id/SeekBarGreen"/>
+
+        <TextView
+            android:id="@+id/TextViewBlue"
+            android:layout_width="35dp"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="17sp"
+            app:layout_constraintStart_toEndOf="@id/SeekBarBlue"
+            app:layout_constraintBottom_toBottomOf="@id/SeekBarBlue"
+            app:layout_constraintTop_toTopOf="@id/SeekBarBlue"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <Button
+        android:id="@+id/Button"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="50dp"
+        android:text="Применить цвет"/>
+
+</LinearLayout>
